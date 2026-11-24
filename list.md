@@ -79,3 +79,15 @@ all of statistics
 精神分析引论
 
 克林索尔的最后夏天
+
+过渡社会理论：毛泽东与上海学派
+
+浮生取义：对华北某县自杀现象的文化解读
+
+<author:谷崎润一郎>
+
+工程控制论 by 钱学森
+
+Computer Graphics from Scratch: A Programmer's Introduction to 3D Rendering
+
+
