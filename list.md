@@ -90,4 +90,10 @@ all of statistics
 
 Computer Graphics from Scratch: A Programmer's Introduction to 3D Rendering
 
+Lesson 12 of Modern Magick
+
+Through the Gate of Light and Shadow
+
+Old style hoodoo
+
 
